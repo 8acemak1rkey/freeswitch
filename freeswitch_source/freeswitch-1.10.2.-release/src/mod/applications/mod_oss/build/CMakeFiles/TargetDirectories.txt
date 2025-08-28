@@ -1,0 +1,3 @@
+/usr/local/src/freeswitch-1.10.2.-release/src/mod/applications/mod_oss/build/CMakeFiles/miniocpp-example.dir
+/usr/local/src/freeswitch-1.10.2.-release/src/mod/applications/mod_oss/build/CMakeFiles/edit_cache.dir
+/usr/local/src/freeswitch-1.10.2.-release/src/mod/applications/mod_oss/build/CMakeFiles/rebuild_cache.dir

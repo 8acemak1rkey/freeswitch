@@ -1,0 +1,10 @@
+{
+     "AccessKeyId": "LTAI5tE6pa56545X5etJdKhP",
+     "AccessKeySecret": "7UM0WYY73AB6whjfiWCzn8LQp7AmhY",
+     "Domain": "nls-meta.cn-shanghai.aliyuncs.com",
+     "ServerVersion": "2018-05-18",
+     "ServerResourcePath": "/pop/2018-05-18/tokens",
+     "IntervalTime": 72000,
+     "DefaultToken": "",
+     "Desc": "私有云调用情况下,仅仅设置DefalutToken字段为default，其他字段不要求；公有云调用情况下务必设置DefaultToken为空，而除DefaultToken之外的其他所有字段务必不为空"
+ }

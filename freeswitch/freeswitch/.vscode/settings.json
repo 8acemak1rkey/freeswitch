@@ -1,0 +1,11 @@
+{
+    "files.associations": {
+        "iostream": "cpp",
+        "ostream": "cpp",
+        "type_traits": "c",
+        "string": "c",
+        "initializer_list": "c",
+        "limits": "c",
+        "typeinfo": "c"
+    }
+}

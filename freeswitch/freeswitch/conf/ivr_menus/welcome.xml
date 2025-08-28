@@ -1,0 +1,124 @@
+<include>
+  <!-- demo IVR setup -->
+  <!-- demo IVR, Main Menu -->
+  <menu name="welcome"
+      greet-long="phrase:demo_ivr_main_menu"
+      greet-short="phrase:demo_ivr_main_menu_short"
+      invalid-sound="ivr/ivr-that_was_an_invalid_entry.wav"
+      exit-sound="voicemail/vm-goodbye.wav"
+      confirm-macro=""
+      confirm-key=""
+      tts-engine="flite"
+      tts-voice="rms"
+      confirm-attempts="3"
+      timeout="10000"
+      inter-digit-timeout="2000"
+      max-failures="3"
+      max-timeouts="3"
+      digit-len="4">
+
+  <!-- ==================== -->
+  <!-- 1. 基础功能选项 -->
+  <!-- ==================== -->
+  <entry action="menu-exec-app" digits="1" param="playback /usr/local/freeswitch/sounds/en/us/callie/misc/8000/misc-welcome_freeswitch_conf_call.wav"/>
+  
+  <entry action="menu-exec-app" digits="2" param="transfer 1001 XML default"/>
+
+  <!-- ==================== -->
+  <!-- 3. 留言功能 -->
+  <!-- ==================== -->
+  <entry action="menu-sub" digits="3" param="voicemail_menu"/>
+
+  <!-- ==================== -->
+  <!-- 4. 模拟排队流程 -->
+  <!-- ==================== -->
+  <entry action="menu-exec-app" digits="4" param="transfer 1235 XML default"/>
+
+  <!-- ==================== -->
+  <!-- 0. 人工服务（带排队通知） -->
+  <!-- ==================== -->
+  <entry action="menu-exec-app" digits="0" param="macro-queue_transfer 1000"/>
+
+  <!-- ==================== -->
+  <!-- 支持输入分机号直转 -->
+  <!-- ==================== -->
+  <!-- <entry action="menu-exec-app" digits="/^([0-9]{4})$/"
+         param="transfer ${regex($1)} XML default"/> -->
+  <entry action="menu-exec-app" digits="/^(10[01][0-9])$/" param="transfer $1 XML features"/>
+
+</menu>
+
+<!-- ############################ -->
+<!-- 子菜单：留言功能 -->
+<!-- ############################ -->
+<menu name="voicemail_menu"
+      greet-long="phrase:demo_ivr_sub_menu"
+      greet-short="phrase:demo_ivr_sub_menu_short"
+      invalid-sound="ivr/ivr-that_was_an_invalid_entry.wav"
+      exit-sound="voicemail/vm-goodbye.wav"
+      timeout="5000">
+  
+  <entry action="menu-exec-app" digits="1" 
+         param="voicemail default ${domain} ${caller_id_number}"/>
+  
+  <entry action="menu-exec-app" digits="2" 
+         param="playback /usr/local/freeswitch/sounds/en/us/callie/misc/8000/misc-welcome_freeswitch_conf_call.wav"/> 
+         
+  <entry action="menu-top" digits="*" param=""/>
+
+</menu>
+
+<!-- ############################ -->
+<!-- 子菜单：排队流程 -->
+<!-- ############################ -->
+<!-- <menu name="queue_menu"
+      greet-long="phrase:demo_ivr_sub_menu"
+      greet-short="phrase:demo_ivr_sub_menu_short"
+      invalid-sound="ivr/ivr-that_was_an_invalid_entry.wav"
+      exit-sound="voicemail/vm-goodbye.wav"
+      timeout="3000"> -->
+  
+  <!-- 播放排队信息 -->
+  <!-- <entry action="menu-exec-app" digits="1" 
+         param="playback phrases/queue_position.wav"/> -->
+  
+  <!-- 保持排队 -->
+  <!-- <entry action="menu-exec-app" digits="2" 
+         param="queue support@default"/> -->
+  
+  <!-- 回主菜单 -->
+  <!-- <entry action="menu-top" digits="*" param=""/> -->
+
+<!-- </menu> -->
+
+<!-- ############################ -->
+<!-- 宏定义：带排队通知的转接 -->
+<!-- ############################ -->
+<macro name="queue_transfer">
+  <input pattern="^(.+)$">
+    <action application="answer"/>
+    <action application="playback" data="phrases/agent_connect_attempt.wav"/>
+    <action application="set" data="continue_on_fail=true"/>
+    <action application="bridge" data="user/$1@${domain}"/>
+    <action application="playback" data="phrases/all_agents_busy.wav"/>
+    <action application="queue" data="support@default"/>
+  </input>
+</macro>
+
+
+<!-- TTS sample; non-functional but it demonstrates say: and TTS -->
+<!--
+  <menu name="demo3"
+      greet-long="say:Press 1 to join the conference, Press 2 to join the other conference"
+      greet-short="say:Press 1 to join the conference, Press 2 to join the other conference"
+      invalid-sound="say:invalid extension"
+      exit-sound="say:exit sound"
+      timeout ="15000"
+      max-failures="3">
+    <entry action="menu-exit" digits="*"/>
+    <entry action="menu-play-sound" digits="1" param="say:You pressed 1"/>
+    <entry action="menu-exec-app" digits="2" param="transfert 1000 XML default"/>
+    <entry action="menu-exec-app" digits="3" param="transfert 1001 XML default"/>
+  </menu>
+-->
+</include>

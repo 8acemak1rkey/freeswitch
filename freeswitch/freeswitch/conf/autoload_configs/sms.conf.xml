@@ -1,0 +1,15 @@
+<configuration name="sms.conf" description="SMS Configuration">
+  <profiles>
+    <profile name="default">
+      <gateways>
+        <gateway name="example" prefix="+" domain="yourdomain.com">
+          <param name="username" value="user"/>
+          <param name="password" value="pass"/>
+        </gateway>
+      </gateways>
+      <routes>
+        <route regex=".*" gateway="example"/>
+      </routes>
+    </profile>
+  </profiles>
+</configuration>

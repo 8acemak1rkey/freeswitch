@@ -1,0 +1,23 @@
+{
+    "url": "wss://nls-gateway.cn-shanghai.aliyuncs.com/ws/v1",
+    "appkey": "41nQU9ULd6QAXmKS",
+    "format": "pcm",
+    "sample_rate": 8000,
+    "voice": "xiaoyun",
+    "volume": 50,
+    "speech_rate": 0,
+    "pitch_rate": 0,
+    "method": 0,
+    "desc": {
+        "url": "访问TTS的url, 如果是调用公有云TTS，无需变动；如果是调用私有云TTS，需根据现场部署情况进行设置，一般为:vip://gateway-ip.vipserver_1:port_1,gateway-ip.vipserver_2:port_2/vipTargetDomain，其中vipServerIp:port可以有一个或者多个，用逗号分割，端口不指定默认为80，最后指定vipServer的Domain",
+        "appkey": "appkey, 调用公有云TTS时需要在阿里云官网获取, 调用私有云TTS时固定设置为(全小写):default",
+        "format": "编码格式，支持pcm, wav, mp3, 保持pcm不变",
+        "sample_rate": "采样率, 8000或16000, 保持8000不变",
+        "volume": "音量, 范围是0~100, 可选参数, 默认50",
+        "voice": "发音人, 支持xiaoyun(女), xiaogang(男)等",
+        "speech_rate": "语速, 范围是-500~500, 可选参数, 默认是0",
+        "pitch_rate": "语调, 范围是-500~500, 可选参数, 默认是0",
+        "method": "合成方法, 可选参数, 默认是0. 参数含义0:不带录音的参数合成; 1:带录音的拼接合成; 2:不带录音的拼接合成; 3:带录音的参数合成",
+        "notice": "此处仅仅是描述信息，无需修改"
+    }
+}

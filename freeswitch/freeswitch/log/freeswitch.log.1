@@ -1,0 +1,183 @@
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [NOTICE] switch_channel.c:1118 New Channel sofia/internal/1002@192.168.19.128 [c1935ff7-040e-4892-97a3-e0ab7143379c]
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_state_machine.c:585 (sofia/internal/1002@192.168.19.128) Running State Change CS_NEW (Cur 1 Tot 8)
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] sofia.c:10255 sofia/internal/1002@192.168.19.128 receiving invite from 192.168.19.1:63012 version: 1.10.2 -release 64bit
+2025-08-12 15:30:42.779318 [DEBUG] sofia.c:10349 verifying acl "domains" for ip/port 192.168.19.1:0.
+2025-08-12 15:30:42.779318 [DEBUG] sofia.c:10378 IP 192.168.19.1 Approved by acl "domains[]". Access Granted.
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] sofia.c:7301 Channel sofia/internal/1002@192.168.19.128 entering state [received][100]
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] sofia.c:7311 Remote SDP:
+c1935ff7-040e-4892-97a3-e0ab7143379c v=0
+c1935ff7-040e-4892-97a3-e0ab7143379c o=- 7 2 IN IP4 192.168.19.1
+c1935ff7-040e-4892-97a3-e0ab7143379c s=CounterPath X-Lite 3.0
+c1935ff7-040e-4892-97a3-e0ab7143379c c=IN IP4 192.168.19.1
+c1935ff7-040e-4892-97a3-e0ab7143379c t=0 0
+c1935ff7-040e-4892-97a3-e0ab7143379c m=audio 46732 RTP/AVP 100 106 0 105 98 8 101
+c1935ff7-040e-4892-97a3-e0ab7143379c a=rtpmap:100 SPEEX/16000
+c1935ff7-040e-4892-97a3-e0ab7143379c a=rtpmap:106 SPEEX-FEC/16000
+c1935ff7-040e-4892-97a3-e0ab7143379c a=rtpmap:105 SPEEX-FEC/8000
+c1935ff7-040e-4892-97a3-e0ab7143379c a=rtpmap:98 iLBC/8000
+c1935ff7-040e-4892-97a3-e0ab7143379c a=rtpmap:101 telephone-event/8000
+c1935ff7-040e-4892-97a3-e0ab7143379c a=fmtp:101 0-15
+c1935ff7-040e-4892-97a3-e0ab7143379c a=alt:1 3 : GDJ3mDOG zs7afb/2 192.168.60.1 46732
+c1935ff7-040e-4892-97a3-e0ab7143379c a=alt:2 2 : xisjTxeE VnT4GRPz 192.168.19.1 46732
+c1935ff7-040e-4892-97a3-e0ab7143379c a=alt:3 1 : Ra2qLiaE JvS592/1 192.168.110.75 46732
+c1935ff7-040e-4892-97a3-e0ab7143379c 
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] sofia.c:7714 (sofia/internal/1002@192.168.19.128) State Change CS_NEW -> CS_INIT
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_state_machine.c:604 (sofia/internal/1002@192.168.19.128) State NEW
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_state_machine.c:585 (sofia/internal/1002@192.168.19.128) Running State Change CS_INIT (Cur 1 Tot 8)
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_state_machine.c:628 (sofia/internal/1002@192.168.19.128) State INIT
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] mod_sofia.c:93 sofia/internal/1002@192.168.19.128 SOFIA INIT
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_state_machine.c:40 sofia/internal/1002@192.168.19.128 Standard INIT
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_state_machine.c:48 (sofia/internal/1002@192.168.19.128) State Change CS_INIT -> CS_ROUTING
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_state_machine.c:628 (sofia/internal/1002@192.168.19.128) State INIT going to sleep
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_state_machine.c:585 (sofia/internal/1002@192.168.19.128) Running State Change CS_ROUTING (Cur 1 Tot 8)
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_channel.c:2332 (sofia/internal/1002@192.168.19.128) Callstate Change DOWN -> RINGING
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_state_machine.c:644 (sofia/internal/1002@192.168.19.128) State ROUTING
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] mod_sofia.c:154 sofia/internal/1002@192.168.19.128 SOFIA ROUTING
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_state_machine.c:236 sofia/internal/1002@192.168.19.128 Standard ROUTING
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [INFO] mod_dialplan_xml.c:637 Processing 1002 <1002>->5001 in context default
+c1935ff7-040e-4892-97a3-e0ab7143379c Dialplan: sofia/internal/1002@192.168.19.128 parsing [default->unimrcp] continue=false
+c1935ff7-040e-4892-97a3-e0ab7143379c Dialplan: sofia/internal/1002@192.168.19.128 Regex (PASS) [unimrcp] destination_number(5001) =~ /^5001$/ break=on-false
+c1935ff7-040e-4892-97a3-e0ab7143379c Dialplan: sofia/internal/1002@192.168.19.128 Action answer()
+c1935ff7-040e-4892-97a3-e0ab7143379c Dialplan: sofia/internal/1002@192.168.19.128 Action lua(names.lua)
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_state_machine.c:287 (sofia/internal/1002@192.168.19.128) State Change CS_ROUTING -> CS_EXECUTE
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_state_machine.c:644 (sofia/internal/1002@192.168.19.128) State ROUTING going to sleep
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_state_machine.c:585 (sofia/internal/1002@192.168.19.128) Running State Change CS_EXECUTE (Cur 1 Tot 8)
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_state_machine.c:651 (sofia/internal/1002@192.168.19.128) State EXECUTE
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] mod_sofia.c:209 sofia/internal/1002@192.168.19.128 SOFIA EXECUTE
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_state_machine.c:329 sofia/internal/1002@192.168.19.128 Standard EXECUTE
+c1935ff7-040e-4892-97a3-e0ab7143379c EXECUTE [depth=0] sofia/internal/1002@192.168.19.128 answer()
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_media.c:5592 Audio Codec Compare [SPEEX:100:16000:20:0:1]/[opus:116:48000:20:0:1]
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_media.c:5592 Audio Codec Compare [SPEEX:100:16000:20:0:1]/[G722:9:8000:20:64000:1]
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_media.c:5592 Audio Codec Compare [SPEEX:100:16000:20:0:1]/[PCMU:0:8000:20:64000:1]
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_media.c:5592 Audio Codec Compare [SPEEX:100:16000:20:0:1]/[PCMA:8:8000:20:64000:1]
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_media.c:5592 Audio Codec Compare [SPEEX-FEC:106:16000:20:0:1]/[opus:116:48000:20:0:1]
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_media.c:5592 Audio Codec Compare [SPEEX-FEC:106:16000:20:0:1]/[G722:9:8000:20:64000:1]
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_media.c:5592 Audio Codec Compare [SPEEX-FEC:106:16000:20:0:1]/[PCMU:0:8000:20:64000:1]
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_media.c:5592 Audio Codec Compare [SPEEX-FEC:106:16000:20:0:1]/[PCMA:8:8000:20:64000:1]
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_media.c:5592 Audio Codec Compare [PCMU:0:8000:20:64000:1]/[opus:116:48000:20:0:1]
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_media.c:5592 Audio Codec Compare [PCMU:0:8000:20:64000:1]/[G722:9:8000:20:64000:1]
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_media.c:5592 Audio Codec Compare [PCMU:0:8000:20:64000:1]/[PCMU:0:8000:20:64000:1]
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_media.c:5647 Audio Codec Compare [PCMU:0:8000:20:64000:1] ++++ is saved as a match
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_media.c:5592 Audio Codec Compare [PCMU:0:8000:20:64000:1]/[PCMA:8:8000:20:64000:1]
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_media.c:5592 Audio Codec Compare [SPEEX-FEC:105:8000:20:0:1]/[opus:116:48000:20:0:1]
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_media.c:5592 Audio Codec Compare [SPEEX-FEC:105:8000:20:0:1]/[G722:9:8000:20:64000:1]
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_media.c:5592 Audio Codec Compare [SPEEX-FEC:105:8000:20:0:1]/[PCMU:0:8000:20:64000:1]
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_media.c:5592 Audio Codec Compare [SPEEX-FEC:105:8000:20:0:1]/[PCMA:8:8000:20:64000:1]
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_media.c:5592 Audio Codec Compare [iLBC:98:8000:30:13330:1]/[opus:116:48000:20:0:1]
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_media.c:5592 Audio Codec Compare [iLBC:98:8000:30:13330:1]/[G722:9:8000:20:64000:1]
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_media.c:5592 Audio Codec Compare [iLBC:98:8000:30:13330:1]/[PCMU:0:8000:20:64000:1]
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_media.c:5592 Audio Codec Compare [iLBC:98:8000:30:13330:1]/[PCMA:8:8000:20:64000:1]
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_media.c:5592 Audio Codec Compare [PCMA:8:8000:20:64000:1]/[opus:116:48000:20:0:1]
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_media.c:5592 Audio Codec Compare [PCMA:8:8000:20:64000:1]/[G722:9:8000:20:64000:1]
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_media.c:5592 Audio Codec Compare [PCMA:8:8000:20:64000:1]/[PCMU:0:8000:20:64000:1]
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_media.c:5592 Audio Codec Compare [PCMA:8:8000:20:64000:1]/[PCMA:8:8000:20:64000:1]
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_media.c:5647 Audio Codec Compare [PCMA:8:8000:20:64000:1] ++++ is saved as a match
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_media.c:5508 Set telephone-event payload to 101@8000
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_media.c:3837 Set Codec sofia/internal/1002@192.168.19.128 PCMU/8000 20 ms 160 samples 64000 bits 1 channels
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_codec.c:111 sofia/internal/1002@192.168.19.128 Original read codec set to PCMU:0
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_media.c:5851 Set telephone-event payload to 101@8000
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_media.c:5909 sofia/internal/1002@192.168.19.128 Set 2833 dtmf send payload to 101 recv payload to 101
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_core_media.c:8659 AUDIO RTP [sofia/internal/1002@192.168.19.128] 192.168.19.128 port 24360 -> 192.168.19.1 port 46732 codec: 0 ms: 20
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.779318 [DEBUG] switch_rtp.c:4408 Starting timer [soft] 160 bytes per 20ms
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.797252 [DEBUG] switch_core_media.c:8973 sofia/internal/1002@192.168.19.128 Set 2833 dtmf send payload to 101
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.797252 [DEBUG] switch_core_media.c:8980 sofia/internal/1002@192.168.19.128 Set 2833 dtmf receive payload to 101
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.797252 [DEBUG] switch_core_media.c:9003 sofia/internal/1002@192.168.19.128 Set rtp dtmf delay to 40
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.797252 [NOTICE] sofia_media.c:92 Pre-Answer sofia/internal/1002@192.168.19.128!
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.797252 [DEBUG] switch_channel.c:3565 (sofia/internal/1002@192.168.19.128) Callstate Change RINGING -> EARLY
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.797252 [DEBUG] switch_core_media.c:8641 Audio params are unchanged for sofia/internal/1002@192.168.19.128.
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.797252 [DEBUG] mod_sofia.c:898 Local SDP sofia/internal/1002@192.168.19.128:
+c1935ff7-040e-4892-97a3-e0ab7143379c v=0
+c1935ff7-040e-4892-97a3-e0ab7143379c o=FreeSWITCH 1754959482 1754959483 IN IP4 192.168.19.128
+c1935ff7-040e-4892-97a3-e0ab7143379c s=FreeSWITCH
+c1935ff7-040e-4892-97a3-e0ab7143379c c=IN IP4 192.168.19.128
+c1935ff7-040e-4892-97a3-e0ab7143379c t=0 0
+c1935ff7-040e-4892-97a3-e0ab7143379c m=audio 24360 RTP/AVP 0 101
+c1935ff7-040e-4892-97a3-e0ab7143379c a=rtpmap:0 PCMU/8000
+c1935ff7-040e-4892-97a3-e0ab7143379c a=rtpmap:101 telephone-event/8000
+c1935ff7-040e-4892-97a3-e0ab7143379c a=fmtp:101 0-16
+c1935ff7-040e-4892-97a3-e0ab7143379c a=ptime:20
+c1935ff7-040e-4892-97a3-e0ab7143379c a=sendrecv
+c1935ff7-040e-4892-97a3-e0ab7143379c 
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.797252 [NOTICE] mod_dptools.c:1406 Channel [sofia/internal/1002@192.168.19.128] has been answered
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.797252 [DEBUG] switch_channel.c:3865 (sofia/internal/1002@192.168.19.128) Callstate Change EARLY -> ACTIVE
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.797252 [DEBUG] sofia.c:7301 Channel sofia/internal/1002@192.168.19.128 entering state [completed][200]
+c1935ff7-040e-4892-97a3-e0ab7143379c EXECUTE [depth=0] sofia/internal/1002@192.168.19.128 lua(names.lua)
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.797252 [DEBUG] switch_ivr_play_say.c:1492 Codec Activated L16@8000hz 1 channels 20ms
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:42.960746 [DEBUG] switch_rtp.c:7720 Correct audio ip/port confirmed.
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:43.037270 [DEBUG] sofia.c:7301 Channel sofia/internal/1002@192.168.19.128 entering state [ready][200]
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:45.577658 [DEBUG] switch_ivr_play_say.c:1933 done playing file /usr/local/freeswitch/sounds/en/us/callie/ivr/ivr-welcome_to_freeswitch.wav
+c1935ff7-040e-4892-97a3-e0ab7143379c EXECUTE [depth=0] sofia/internal/1002@192.168.19.128 play_and_detect_speech(ivr/ivr-this_ivr_will_let_you_test_features.wav detect:unimrcp {start-input-timers=false,no-input-timeout=80000,recognition-timeout=80000} hello)
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:45.597294 [INFO] mod_unimrcp.c:3134 asr_handle: name = unimrcp, codec = (null), rate = 8000, grammar = (null), param = (null)
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:45.597294 [INFO] mod_unimrcp.c:3136 codec = L16, rate = 8000, dest = (null)
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:45.597294 [DEBUG] mod_unimrcp.c:690 (ASR-14) audio queue created
+2025-08-12 15:30:45.597294 [NOTICE] mrcp_application.c:96 (ASR-14) Create MRCP Handle 0x7f4b7004aa60 [unimrcpserver-mrcp2]
+2025-08-12 15:30:45.597294 [INFO] mrcp_client_session.c:133 (ASR-14) Create Channel ASR-14 <new>
+2025-08-12 15:30:45.597294 [DEBUG] apt_task.c:265 () Signal Message to [MRCP Client] [0x7f4b70041590;4;0]
+2025-08-12 15:30:45.597294 [DEBUG] apt_task.c:337 () Process Message [MRCP Client] [0x7f4b70041590;4;0]
+2025-08-12 15:30:45.597294 [INFO] mrcp_client_session.c:387 (ASR-14) Receive App Request ASR-14 <new> [2]
+2025-08-12 15:30:45.597294 [WARNING] mrcp_client_session.c:1269 (ASR-14) Failed to Create Session ASR-14 <new> [2]
+2025-08-12 15:30:45.597294 [INFO] mrcp_client_session.c:533 (ASR-14) Raise App Response ASR-14 <new> [2] FAILURE [1]
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:45.597294 [ERR] mod_unimrcp.c:1920 (ASR-14) RECOGNIZER channel error!
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:45.597294 [DEBUG] mod_unimrcp.c:1584 (ASR-14) CLOSED ==> ERROR
+2025-08-12 15:30:45.597294 [DEBUG] apt_consumer_task.c:141 () Wait for Messages [MRCP Client]
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:45.597294 [DEBUG] mod_unimrcp.c:1068 (ASR-14) Terminating MRCP session
+2025-08-12 15:30:45.597294 [DEBUG] apt_task.c:265 () Signal Message to [MRCP Client] [0x7f4b700328e0;4;0]
+2025-08-12 15:30:45.597294 [DEBUG] apt_task.c:337 () Process Message [MRCP Client] [0x7f4b700328e0;4;0]
+2025-08-12 15:30:45.597294 [INFO] mrcp_client_session.c:387 (ASR-14) Receive App Request ASR-14 <new> [1]
+2025-08-12 15:30:45.597294 [INFO] mrcp_client_session.c:455 (ASR-14) Raise App Response ASR-14 <new> [1] SUCCESS [0]
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:45.597294 [DEBUG] mod_unimrcp.c:1835 (ASR-14) Destroying MRCP session
+2025-08-12 15:30:45.597294 [NOTICE] mrcp_application.c:182 (ASR-14) Destroy MRCP Handle ASR-14
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:45.597294 [DEBUG] mod_unimrcp.c:1584 (ASR-14) ERROR ==> CLOSED
+2025-08-12 15:30:45.677496 [DEBUG] apt_consumer_task.c:141 () Wait for Messages [MRCP Client]
+2025-08-12 15:30:45.677496 [CRIT] switch_cpp.cpp:1443 Result is 'nil'
+2025-08-12 15:30:45.937541 [INFO] mod_unimrcp.c:1631 speech_handle: name = unimrcp, rate = 8000, speed = 0, samples = 160, voice = , engine = unimrcp, param = (null)
+2025-08-12 15:30:45.937541 [INFO] mod_unimrcp.c:1634 voice = xiaofang, rate = 8000
+2025-08-12 15:30:45.937541 [DEBUG] mod_unimrcp.c:690 (TTS-15) audio queue created
+2025-08-12 15:30:45.937541 [NOTICE] mrcp_application.c:96 (TTS-15) Create MRCP Handle 0x7f4b70055a80 [unimrcpserver-mrcp2]
+2025-08-12 15:30:45.937541 [INFO] mrcp_client_session.c:133 (TTS-15) Create Channel TTS-15 <new>
+2025-08-12 15:30:45.937541 [DEBUG] apt_task.c:265 () Signal Message to [MRCP Client] [0x7f4b70041590;4;0]
+2025-08-12 15:30:45.937541 [DEBUG] apt_task.c:337 () Process Message [MRCP Client] [0x7f4b70041590;4;0]
+2025-08-12 15:30:45.937541 [INFO] mrcp_client_session.c:387 (TTS-15) Receive App Request TTS-15 <new> [2]
+2025-08-12 15:30:45.937541 [WARNING] mrcp_client_session.c:1269 (TTS-15) Failed to Create Session TTS-15 <new> [2]
+2025-08-12 15:30:45.937541 [INFO] mrcp_client_session.c:533 (TTS-15) Raise App Response TTS-15 <new> [2] FAILURE [1]
+2025-08-12 15:30:45.937541 [ERR] mod_unimrcp.c:1920 (TTS-15) SYNTHESIZER channel error!
+2025-08-12 15:30:45.937541 [DEBUG] mod_unimrcp.c:1584 (TTS-15) CLOSED ==> ERROR
+2025-08-12 15:30:45.937541 [DEBUG] apt_consumer_task.c:141 () Wait for Messages [MRCP Client]
+2025-08-12 15:30:45.937541 [DEBUG] mod_unimrcp.c:1068 (TTS-15) Terminating MRCP session
+2025-08-12 15:30:45.937541 [DEBUG] apt_task.c:265 () Signal Message to [MRCP Client] [0x7f4b70041590;4;0]
+2025-08-12 15:30:45.937541 [DEBUG] apt_task.c:337 () Process Message [MRCP Client] [0x7f4b70041590;4;0]
+2025-08-12 15:30:45.937541 [INFO] mrcp_client_session.c:387 (TTS-15) Receive App Request TTS-15 <new> [1]
+2025-08-12 15:30:45.937541 [INFO] mrcp_client_session.c:455 (TTS-15) Raise App Response TTS-15 <new> [1] SUCCESS [0]
+2025-08-12 15:30:45.937541 [DEBUG] mod_unimrcp.c:1835 (TTS-15) Destroying MRCP session
+2025-08-12 15:30:45.937541 [NOTICE] mrcp_application.c:182 (TTS-15) Destroy MRCP Handle TTS-15
+2025-08-12 15:30:45.937541 [DEBUG] mod_unimrcp.c:1584 (TTS-15) ERROR ==> CLOSED
+2025-08-12 15:30:45.957261 [DEBUG] apt_consumer_task.c:141 () Wait for Messages [MRCP Client]
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:45.957261 [ERR] switch_ivr_play_say.c:3006 Invalid TTS module unimrcp[xiaofang]!
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:45.957261 [DEBUG] switch_cpp.cpp:731 CoreSession::hangup
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:45.957261 [NOTICE] switch_cpp.cpp:733 Hangup sofia/internal/1002@192.168.19.128 [CS_EXECUTE] [NORMAL_CLEARING]
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:45.957261 [DEBUG] switch_cpp.cpp:1187 sofia/internal/1002@192.168.19.128 destroy/unlink session from object
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:45.957261 [DEBUG] switch_core_session.c:2905 sofia/internal/1002@192.168.19.128 skip receive message [APPLICATION_EXEC_COMPLETE] (channel is hungup already)
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:45.957261 [DEBUG] switch_core_state_machine.c:651 (sofia/internal/1002@192.168.19.128) State EXECUTE going to sleep
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:45.957261 [DEBUG] switch_core_state_machine.c:585 (sofia/internal/1002@192.168.19.128) Running State Change CS_HANGUP (Cur 1 Tot 8)
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:45.977166 [DEBUG] switch_core_state_machine.c:848 (sofia/internal/1002@192.168.19.128) Callstate Change ACTIVE -> HANGUP
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:45.977166 [DEBUG] switch_core_state_machine.c:850 (sofia/internal/1002@192.168.19.128) State HANGUP
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:45.977166 [DEBUG] mod_sofia.c:453 Channel sofia/internal/1002@192.168.19.128 hanging up, cause: NORMAL_CLEARING
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:45.977166 [DEBUG] mod_sofia.c:507 Sending BYE to sofia/internal/1002@192.168.19.128
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:45.977166 [DEBUG] switch_core_state_machine.c:60 sofia/internal/1002@192.168.19.128 Standard HANGUP, cause: NORMAL_CLEARING
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:45.977166 [DEBUG] switch_core_state_machine.c:850 (sofia/internal/1002@192.168.19.128) State HANGUP going to sleep
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:45.977166 [DEBUG] switch_core_state_machine.c:620 (sofia/internal/1002@192.168.19.128) State Change CS_HANGUP -> CS_REPORTING
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:45.977166 [DEBUG] switch_core_state_machine.c:585 (sofia/internal/1002@192.168.19.128) Running State Change CS_REPORTING (Cur 1 Tot 8)
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:45.977166 [DEBUG] switch_core_state_machine.c:936 (sofia/internal/1002@192.168.19.128) State REPORTING
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:45.977166 [DEBUG] switch_core_state_machine.c:174 sofia/internal/1002@192.168.19.128 Standard REPORTING, cause: NORMAL_CLEARING
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:45.977166 [DEBUG] switch_core_state_machine.c:936 (sofia/internal/1002@192.168.19.128) State REPORTING going to sleep
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:45.977166 [DEBUG] switch_core_state_machine.c:611 (sofia/internal/1002@192.168.19.128) State Change CS_REPORTING -> CS_DESTROY
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:45.977166 [DEBUG] switch_core_session.c:1726 Session 8 (sofia/internal/1002@192.168.19.128) Locked, Waiting on external entities
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:45.977166 [NOTICE] switch_core_session.c:1744 Session 8 (sofia/internal/1002@192.168.19.128) Ended
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:45.977166 [NOTICE] switch_core_session.c:1748 Close Channel sofia/internal/1002@192.168.19.128 [CS_DESTROY]
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:45.977166 [DEBUG] switch_core_state_machine.c:739 (sofia/internal/1002@192.168.19.128) Running State Change CS_DESTROY (Cur 0 Tot 8)
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:45.977166 [DEBUG] switch_core_state_machine.c:749 (sofia/internal/1002@192.168.19.128) State DESTROY
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:45.977166 [DEBUG] mod_sofia.c:364 sofia/internal/1002@192.168.19.128 SOFIA DESTROY
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:45.977166 [DEBUG] switch_core_state_machine.c:181 sofia/internal/1002@192.168.19.128 Standard DESTROY
+c1935ff7-040e-4892-97a3-e0ab7143379c 2025-08-12 15:30:45.977166 [DEBUG] switch_core_state_machine.c:749 (sofia/internal/1002@192.168.19.128) State DESTROY going to sleep
+2025-08-12 17:18:18.453364 [WARNING] switch_scheduler.c:117 Task was executed late by 4 seconds 1 heartbeat (core)
+2025-08-12 17:18:21.295693 [NOTICE] mod_cdr_csv.c:127 Rotated CDR logfile /usr/local/freeswitch/log/cdr-csv/Master.csv
